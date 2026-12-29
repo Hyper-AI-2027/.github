@@ -27,15 +27,15 @@ Every project is designed for clarity, speed and a smooth macOS 13-26 experience
 ---
 
 ## What We Share
-- ElevenLabs 2027 - top ai pick for 2027
-- Suno AI 2027 - top ai pick for 2027
+- ElevenLabs Pro 2027 - top ai pick for 2027
+- Suno AI Pro 2027 - top ai pick for 2027
 - 2027 edition setup guides and quick-start notes
 - Collections for Apple Silicon and Intel Macs
 
 ---
 
 <div align="center">
-  <a href="https://github.com/Hyper-AI-2027/Hyper-ElevenLabs-2027" target="_blank">
+  <a href="https://github.com/Hyper-AI-2027/Hyper-ElevenLabs-Pro-2027" target="_blank">
     <img src="https://img.shields.io/badge/Explore%20Repositories-0EA5E9?style=for-the-badge&logo=github&logoColor=white"
          width="300" alt="Explore Repositories" style="border-radius:40px;" />
   </a>
