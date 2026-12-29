@@ -10,8 +10,8 @@
 Hyper AI 2027 - top AI tools and assistants - 2027 edition.
 
 ## Repositories
-- [Hyper-ElevenLabs-2027](https://github.com/Hyper-AI-2027/Hyper-ElevenLabs-2027)
-- [Hyper-Suno-AI-2027](https://github.com/Hyper-AI-2027/Hyper-Suno-AI-2027)
+- [Hyper-ElevenLabs-Pro-2027](https://github.com/Hyper-AI-2027/Hyper-ElevenLabs-Pro-2027)
+- [Hyper-Suno-AI-Pro-2027](https://github.com/Hyper-AI-2027/Hyper-Suno-AI-Pro-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
